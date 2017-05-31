@@ -1,3 +1,3 @@
-[[Nützliche Links|useful-links]]
+[[Nützliche Links|Nützliche Links]]
 
-[[Schritte, um eine Mixed Reality (= HoloLens) App in Unity anzulegen|mixed-reality-steps]]
+[[Schritte, um eine Mixed Reality (= HoloLens) App in Unity anzulegen|Mixed Reality Schritte]]
