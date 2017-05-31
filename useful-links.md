@@ -1,0 +1,4 @@
+- Informationen und Tutorials über Git:
+  - [Das Git-Buch](http://gitbu.ch/)
+  - [Pro Git](https://git-scm.com/book/de/v1)
+  - [Interaktives Tutorial](https://try.github.io/levels/1/challenges/1)
